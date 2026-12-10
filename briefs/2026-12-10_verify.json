@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "window": {
+    "start": "18:00",
+    "end": "20:00"
+  },
+  "verified_utc": "2026-12-10T17:02:21.954692+00:00",
+  "gate_prior": {
+    "hours_compared": [
+      "00",
+      "01"
+    ],
+    "obs_mean_kt": 1.9,
+    "model_mean_kt": 5.8,
+    "ratio": 0.33,
+    "note": "obs materially WEAKER than model \u2014 model may be over-blowing"
+  },
+  "stations": [
+    {
+      "station": "Newport",
+      "fix_key": "east_passage",
+      "fix_name": "East Passage / off Hope Island",
+      "forecast": {
+        "avg_speed": 6.2,
+        "dir": 55,
+        "max_gust": 13.4
+      },
+      "actual": null,
+      "score": null
+    },
+    {
+      "station": "Conimicut Light",
+      "fix_key": "poppasquash",
+      "fix_name": "Off Poppasquash Point",
+      "forecast": {
+        "avg_speed": 5.3,
+        "dir": 50,
+        "max_gust": 12.1
+      },
+      "actual": null,
+      "score": null
+    }
+  ],
+  "overall": "no-data"
+}
