@@ -2,10 +2,10 @@
   "harbor": "Bristol Harbor",
   "date": "2026-12-23",
   "window": {
-    "start": "10:00",
-    "end": "18:00"
+    "start": "18:00",
+    "end": "20:00"
   },
-  "generated_utc": "2026-12-23T17:42:13.156531+00:00",
+  "generated_utc": "2026-12-23T21:25:53.178849+00:00",
   "tide": {
     "station": {
       "id": "8452660",
@@ -1065,26 +1065,7 @@
           "Velocity_Major": -0.35
         }
       ],
-      "window": [
-        {
-          "Type": "slack",
-          "meanFloodDir": 11,
-          "Bin": "1",
-          "meanEbbDir": 199,
-          "Time": "2026-12-23 11:38",
-          "Depth": "10",
-          "Velocity_Major": 0
-        },
-        {
-          "Type": "flood",
-          "meanFloodDir": 11,
-          "Bin": "1",
-          "meanEbbDir": 199,
-          "Time": "2026-12-23 17:16",
-          "Depth": "10",
-          "Velocity_Major": 0.44
-        }
-      ]
+      "window": []
     },
     {
       "id": "ACT2156",
@@ -1173,18 +1154,9 @@
           "meanFloodDir": 23,
           "Bin": "1",
           "meanEbbDir": 216,
-          "Time": "2026-12-23 12:50",
+          "Time": "2026-12-23 19:52",
           "Depth": "7",
           "Velocity_Major": 0
-        },
-        {
-          "Type": "flood",
-          "meanFloodDir": 23,
-          "Bin": "1",
-          "meanEbbDir": 216,
-          "Time": "2026-12-23 16:34",
-          "Depth": "7",
-          "Velocity_Major": 0.88
         }
       ]
     }
@@ -1225,7 +1197,7 @@
           "dir": 139,
           "models": {
             "ncep_hrrr_conus": 2.5,
-            "ecmwf_ifs025": 6.6,
+            "ecmwf_ifs025": 6.4,
             "gfs_seamless": 2.5
           }
         },
@@ -1269,7 +1241,7 @@
           "dir": 120,
           "models": {
             "ncep_hrrr_conus": 4.8,
-            "ecmwf_ifs025": 6.8,
+            "ecmwf_ifs025": 7.0,
             "gfs_seamless": 4.8
           }
         },
@@ -1280,7 +1252,7 @@
           "dir": 129,
           "models": {
             "ncep_hrrr_conus": 8.4,
-            "ecmwf_ifs025": 7.0,
+            "ecmwf_ifs025": 7.2,
             "gfs_seamless": 8.4
           }
         },
@@ -1302,7 +1274,7 @@
           "dir": 140,
           "models": {
             "ncep_hrrr_conus": 8.7,
-            "ecmwf_ifs025": 7.7,
+            "ecmwf_ifs025": 7.4,
             "gfs_seamless": 8.7
           }
         },
@@ -1313,7 +1285,7 @@
           "dir": 141,
           "models": {
             "ncep_hrrr_conus": 8.8,
-            "ecmwf_ifs025": 8.1,
+            "ecmwf_ifs025": 7.7,
             "gfs_seamless": 8.8
           }
         },
@@ -1324,155 +1296,155 @@
           "dir": 147,
           "models": {
             "ncep_hrrr_conus": 9.2,
-            "ecmwf_ifs025": 8.2,
+            "ecmwf_ifs025": 8.1,
             "gfs_seamless": 9.2
           }
         },
         {
           "time": "2026-12-23T12:00",
-          "speed": 9.1,
-          "gust": 21.6,
-          "dir": 157,
+          "speed": 7.5,
+          "gust": 16.9,
+          "dir": 141,
           "models": {
-            "ncep_hrrr_conus": 9.1,
-            "ecmwf_ifs025": 8.2,
-            "gfs_seamless": 9.1
+            "ncep_hrrr_conus": 7.5,
+            "ecmwf_ifs025": 8.7,
+            "gfs_seamless": 7.5
           }
         },
         {
           "time": "2026-12-23T13:00",
-          "speed": 9.1,
-          "gust": 20.2,
-          "dir": 148,
-          "models": {
-            "ncep_hrrr_conus": 9.1,
-            "ecmwf_ifs025": 8.4,
-            "gfs_seamless": 9.1
-          }
-        },
-        {
-          "time": "2026-12-23T14:00",
-          "speed": 9.5,
-          "gust": 21.2,
-          "dir": 152,
-          "models": {
-            "ncep_hrrr_conus": 9.5,
-            "ecmwf_ifs025": 8.5,
-            "gfs_seamless": 9.5
-          }
-        },
-        {
-          "time": "2026-12-23T15:00",
           "speed": 9.2,
-          "gust": 21.4,
-          "dir": 156,
+          "gust": 16.9,
+          "dir": 141,
           "models": {
             "ncep_hrrr_conus": 9.2,
-            "ecmwf_ifs025": 8.7,
+            "ecmwf_ifs025": 8.9,
             "gfs_seamless": 9.2
           }
         },
         {
-          "time": "2026-12-23T16:00",
-          "speed": 7.0,
-          "gust": 15.2,
-          "dir": 146,
+          "time": "2026-12-23T14:00",
+          "speed": 7.2,
+          "gust": 15.7,
+          "dir": 137,
           "models": {
-            "ncep_hrrr_conus": 7.0,
-            "ecmwf_ifs025": 8.9,
-            "gfs_seamless": 7.0
+            "ncep_hrrr_conus": 7.2,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 7.2
+          }
+        },
+        {
+          "time": "2026-12-23T15:00",
+          "speed": 7.4,
+          "gust": 18.5,
+          "dir": 156,
+          "models": {
+            "ncep_hrrr_conus": 7.4,
+            "ecmwf_ifs025": 8.7,
+            "gfs_seamless": 7.4
+          }
+        },
+        {
+          "time": "2026-12-23T16:00",
+          "speed": 5.6,
+          "gust": 12.6,
+          "dir": 140,
+          "models": {
+            "ncep_hrrr_conus": 5.6,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 5.6
           }
         },
         {
           "time": "2026-12-23T17:00",
-          "speed": 6.2,
-          "gust": 12.6,
-          "dir": 145,
+          "speed": 4.3,
+          "gust": 9.9,
+          "dir": 136,
           "models": {
-            "ncep_hrrr_conus": 6.2,
-            "ecmwf_ifs025": 9.3,
-            "gfs_seamless": 6.2
+            "ncep_hrrr_conus": 4.3,
+            "ecmwf_ifs025": 9.5,
+            "gfs_seamless": 4.3
           }
         },
         {
           "time": "2026-12-23T18:00",
-          "speed": 6.5,
-          "gust": 14.0,
-          "dir": 150,
+          "speed": 5.8,
+          "gust": 12.4,
+          "dir": 143,
           "models": {
-            "ncep_hrrr_conus": 6.5,
-            "ecmwf_ifs025": 9.7,
-            "gfs_seamless": 6.5
+            "ncep_hrrr_conus": 5.8,
+            "ecmwf_ifs025": 10.3,
+            "gfs_seamless": 5.8
           }
         },
         {
           "time": "2026-12-23T19:00",
-          "speed": 10.4,
-          "gust": 18.9,
-          "dir": 164,
+          "speed": 7.4,
+          "gust": 15.7,
+          "dir": 153,
           "models": {
-            "ncep_hrrr_conus": 10.4,
-            "ecmwf_ifs025": 10.2,
-            "gfs_seamless": 10.4
+            "ncep_hrrr_conus": 7.4,
+            "ecmwf_ifs025": 10.9,
+            "gfs_seamless": 7.4
           }
         },
         {
           "time": "2026-12-23T20:00",
-          "speed": 10.9,
-          "gust": 18.3,
-          "dir": 156,
+          "speed": 8.8,
+          "gust": 16.9,
+          "dir": 155,
           "models": {
-            "ncep_hrrr_conus": 10.9,
-            "ecmwf_ifs025": 10.6,
-            "gfs_seamless": 10.9
+            "ncep_hrrr_conus": 8.8,
+            "ecmwf_ifs025": 11.3,
+            "gfs_seamless": 8.8
           }
         },
         {
           "time": "2026-12-23T21:00",
-          "speed": 9.5,
-          "gust": 16.3,
-          "dir": 154,
+          "speed": 9.8,
+          "gust": 17.1,
+          "dir": 159,
           "models": {
-            "ncep_hrrr_conus": 9.5,
-            "ecmwf_ifs025": 11.2,
-            "gfs_seamless": 9.5
+            "ncep_hrrr_conus": 9.8,
+            "ecmwf_ifs025": 11.6,
+            "gfs_seamless": 9.8
           }
         },
         {
           "time": "2026-12-23T22:00",
-          "speed": 10.2,
-          "gust": 20.8,
-          "dir": 147,
+          "speed": 9.8,
+          "gust": 19.6,
+          "dir": 155,
           "models": {
-            "ncep_hrrr_conus": 10.2,
-            "ecmwf_ifs025": 11.8,
-            "gfs_seamless": 10.2
+            "ncep_hrrr_conus": 9.8,
+            "ecmwf_ifs025": 11.9,
+            "gfs_seamless": 9.8
           }
         },
         {
           "time": "2026-12-23T23:00",
-          "speed": 11.4,
-          "gust": 22.2,
-          "dir": 147,
+          "speed": 11.8,
+          "gust": 22.5,
+          "dir": 151,
           "models": {
-            "ncep_hrrr_conus": 11.4,
-            "ecmwf_ifs025": 12.7,
-            "gfs_seamless": 11.4
+            "ncep_hrrr_conus": 11.8,
+            "ecmwf_ifs025": 12.1,
+            "gfs_seamless": 11.8
           }
         }
       ],
       "summary": {
-        "avg_speed": 8.3,
-        "max_gust": 21.6,
-        "dir_start": 141,
-        "dir_end": 150,
-        "veer": 9,
+        "avg_speed": 7.3,
+        "max_gust": 16.9,
+        "dir_start": 143,
+        "dir_end": 155,
+        "veer": 12,
         "model_avgs": {
-          "ncep_hrrr_conus": 8.3,
-          "ecmwf_ifs025": 8.7,
-          "gfs_seamless": 8.3
+          "ncep_hrrr_conus": 7.3,
+          "ecmwf_ifs025": 10.8,
+          "gfs_seamless": 7.3
         },
-        "spread": 0.4
+        "spread": 3.5
       }
     },
     {
@@ -1510,7 +1482,7 @@
           "dir": 57,
           "models": {
             "ncep_hrrr_conus": 1.8,
-            "ecmwf_ifs025": 6.6,
+            "ecmwf_ifs025": 6.4,
             "gfs_seamless": 1.8
           }
         },
@@ -1554,7 +1526,7 @@
           "dir": 109,
           "models": {
             "ncep_hrrr_conus": 4.5,
-            "ecmwf_ifs025": 6.8,
+            "ecmwf_ifs025": 7.0,
             "gfs_seamless": 4.5
           }
         },
@@ -1565,7 +1537,7 @@
           "dir": 122,
           "models": {
             "ncep_hrrr_conus": 6.6,
-            "ecmwf_ifs025": 7.0,
+            "ecmwf_ifs025": 7.2,
             "gfs_seamless": 6.6
           }
         },
@@ -1587,7 +1559,7 @@
           "dir": 136,
           "models": {
             "ncep_hrrr_conus": 8.5,
-            "ecmwf_ifs025": 7.7,
+            "ecmwf_ifs025": 7.4,
             "gfs_seamless": 8.5
           }
         },
@@ -1598,7 +1570,7 @@
           "dir": 140,
           "models": {
             "ncep_hrrr_conus": 10.1,
-            "ecmwf_ifs025": 8.1,
+            "ecmwf_ifs025": 7.7,
             "gfs_seamless": 10.1
           }
         },
@@ -1609,155 +1581,155 @@
           "dir": 144,
           "models": {
             "ncep_hrrr_conus": 10.4,
-            "ecmwf_ifs025": 8.2,
+            "ecmwf_ifs025": 8.1,
             "gfs_seamless": 10.4
           }
         },
         {
           "time": "2026-12-23T12:00",
-          "speed": 10.3,
-          "gust": 22.4,
-          "dir": 152,
+          "speed": 8.6,
+          "gust": 17.7,
+          "dir": 139,
           "models": {
-            "ncep_hrrr_conus": 10.3,
-            "ecmwf_ifs025": 8.2,
-            "gfs_seamless": 10.3
+            "ncep_hrrr_conus": 8.6,
+            "ecmwf_ifs025": 8.7,
+            "gfs_seamless": 8.6
           }
         },
         {
           "time": "2026-12-23T13:00",
           "speed": 10.1,
-          "gust": 20.8,
-          "dir": 146,
+          "gust": 17.9,
+          "dir": 139,
           "models": {
             "ncep_hrrr_conus": 10.1,
-            "ecmwf_ifs025": 8.4,
+            "ecmwf_ifs025": 8.9,
             "gfs_seamless": 10.1
           }
         },
         {
           "time": "2026-12-23T14:00",
-          "speed": 10.4,
-          "gust": 22.0,
-          "dir": 151,
+          "speed": 8.3,
+          "gust": 16.5,
+          "dir": 136,
           "models": {
-            "ncep_hrrr_conus": 10.4,
-            "ecmwf_ifs025": 8.5,
-            "gfs_seamless": 10.4
+            "ncep_hrrr_conus": 8.3,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 8.3
           }
         },
         {
           "time": "2026-12-23T15:00",
-          "speed": 10.3,
-          "gust": 22.0,
-          "dir": 152,
+          "speed": 8.3,
+          "gust": 19.0,
+          "dir": 153,
           "models": {
-            "ncep_hrrr_conus": 10.3,
+            "ncep_hrrr_conus": 8.3,
             "ecmwf_ifs025": 8.7,
-            "gfs_seamless": 10.3
+            "gfs_seamless": 8.3
           }
         },
         {
           "time": "2026-12-23T16:00",
-          "speed": 7.9,
-          "gust": 15.6,
-          "dir": 142,
+          "speed": 6.5,
+          "gust": 13.0,
+          "dir": 137,
           "models": {
-            "ncep_hrrr_conus": 7.9,
-            "ecmwf_ifs025": 8.9,
-            "gfs_seamless": 7.9
+            "ncep_hrrr_conus": 6.5,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 6.5
           }
         },
         {
           "time": "2026-12-23T17:00",
-          "speed": 6.8,
-          "gust": 13.2,
-          "dir": 141,
+          "speed": 5.0,
+          "gust": 10.5,
+          "dir": 132,
           "models": {
-            "ncep_hrrr_conus": 6.8,
-            "ecmwf_ifs025": 9.3,
-            "gfs_seamless": 6.8
+            "ncep_hrrr_conus": 5.0,
+            "ecmwf_ifs025": 9.5,
+            "gfs_seamless": 5.0
           }
         },
         {
           "time": "2026-12-23T18:00",
-          "speed": 7.0,
-          "gust": 14.6,
-          "dir": 142,
+          "speed": 6.5,
+          "gust": 13.0,
+          "dir": 137,
           "models": {
-            "ncep_hrrr_conus": 7.0,
-            "ecmwf_ifs025": 9.7,
-            "gfs_seamless": 7.0
+            "ncep_hrrr_conus": 6.5,
+            "ecmwf_ifs025": 10.3,
+            "gfs_seamless": 6.5
           }
         },
         {
           "time": "2026-12-23T19:00",
-          "speed": 11.9,
-          "gust": 20.2,
-          "dir": 158,
+          "speed": 8.4,
+          "gust": 16.5,
+          "dir": 147,
           "models": {
-            "ncep_hrrr_conus": 11.9,
-            "ecmwf_ifs025": 10.2,
-            "gfs_seamless": 11.9
+            "ncep_hrrr_conus": 8.4,
+            "ecmwf_ifs025": 10.9,
+            "gfs_seamless": 8.4
           }
         },
         {
           "time": "2026-12-23T20:00",
-          "speed": 12.0,
-          "gust": 19.2,
-          "dir": 152,
+          "speed": 10.0,
+          "gust": 18.1,
+          "dir": 149,
           "models": {
-            "ncep_hrrr_conus": 12.0,
-            "ecmwf_ifs025": 10.6,
-            "gfs_seamless": 12.0
+            "ncep_hrrr_conus": 10.0,
+            "ecmwf_ifs025": 11.3,
+            "gfs_seamless": 10.0
           }
         },
         {
           "time": "2026-12-23T21:00",
-          "speed": 10.7,
-          "gust": 17.7,
-          "dir": 148,
+          "speed": 10.9,
+          "gust": 18.1,
+          "dir": 156,
           "models": {
-            "ncep_hrrr_conus": 10.7,
-            "ecmwf_ifs025": 11.2,
-            "gfs_seamless": 10.7
+            "ncep_hrrr_conus": 10.9,
+            "ecmwf_ifs025": 11.6,
+            "gfs_seamless": 10.9
           }
         },
         {
           "time": "2026-12-23T22:00",
-          "speed": 10.8,
-          "gust": 17.7,
-          "dir": 143,
+          "speed": 10.6,
+          "gust": 17.5,
+          "dir": 152,
           "models": {
-            "ncep_hrrr_conus": 10.8,
-            "ecmwf_ifs025": 11.8,
-            "gfs_seamless": 10.8
+            "ncep_hrrr_conus": 10.6,
+            "ecmwf_ifs025": 11.9,
+            "gfs_seamless": 10.6
           }
         },
         {
           "time": "2026-12-23T23:00",
-          "speed": 11.9,
-          "gust": 22.4,
-          "dir": 143,
+          "speed": 12.9,
+          "gust": 23.5,
+          "dir": 148,
           "models": {
-            "ncep_hrrr_conus": 11.9,
-            "ecmwf_ifs025": 12.7,
-            "gfs_seamless": 11.9
+            "ncep_hrrr_conus": 12.9,
+            "ecmwf_ifs025": 12.1,
+            "gfs_seamless": 12.9
           }
         }
       ],
       "summary": {
-        "avg_speed": 9.3,
-        "max_gust": 22.4,
-        "dir_start": 140,
-        "dir_end": 142,
-        "veer": 2,
+        "avg_speed": 8.3,
+        "max_gust": 18.1,
+        "dir_start": 137,
+        "dir_end": 149,
+        "veer": 12,
         "model_avgs": {
-          "ncep_hrrr_conus": 9.3,
-          "ecmwf_ifs025": 8.7,
-          "gfs_seamless": 9.3
+          "ncep_hrrr_conus": 8.3,
+          "ecmwf_ifs025": 10.8,
+          "gfs_seamless": 8.3
         },
-        "spread": 0.6
+        "spread": 2.5
       }
     },
     {
@@ -1795,7 +1767,7 @@
           "dir": 119,
           "models": {
             "ncep_hrrr_conus": 1.8,
-            "ecmwf_ifs025": 6.6,
+            "ecmwf_ifs025": 6.4,
             "gfs_seamless": 1.8
           }
         },
@@ -1839,7 +1811,7 @@
           "dir": 122,
           "models": {
             "ncep_hrrr_conus": 2.8,
-            "ecmwf_ifs025": 6.8,
+            "ecmwf_ifs025": 7.0,
             "gfs_seamless": 2.8
           }
         },
@@ -1850,7 +1822,7 @@
           "dir": 126,
           "models": {
             "ncep_hrrr_conus": 3.5,
-            "ecmwf_ifs025": 7.0,
+            "ecmwf_ifs025": 7.2,
             "gfs_seamless": 3.5
           }
         },
@@ -1872,7 +1844,7 @@
           "dir": 136,
           "models": {
             "ncep_hrrr_conus": 7.8,
-            "ecmwf_ifs025": 7.7,
+            "ecmwf_ifs025": 7.4,
             "gfs_seamless": 7.8
           }
         },
@@ -1883,7 +1855,7 @@
           "dir": 135,
           "models": {
             "ncep_hrrr_conus": 7.7,
-            "ecmwf_ifs025": 8.1,
+            "ecmwf_ifs025": 7.7,
             "gfs_seamless": 7.7
           }
         },
@@ -1894,155 +1866,155 @@
           "dir": 143,
           "models": {
             "ncep_hrrr_conus": 10.1,
-            "ecmwf_ifs025": 8.2,
+            "ecmwf_ifs025": 8.1,
             "gfs_seamless": 10.1
           }
         },
         {
           "time": "2026-12-23T12:00",
-          "speed": 10.3,
-          "gust": 22.5,
-          "dir": 151,
+          "speed": 7.5,
+          "gust": 18.1,
+          "dir": 138,
           "models": {
-            "ncep_hrrr_conus": 10.3,
-            "ecmwf_ifs025": 8.2,
-            "gfs_seamless": 10.3
+            "ncep_hrrr_conus": 7.5,
+            "ecmwf_ifs025": 8.7,
+            "gfs_seamless": 7.5
           }
         },
         {
           "time": "2026-12-23T13:00",
-          "speed": 10.1,
-          "gust": 20.8,
-          "dir": 146,
+          "speed": 10.0,
+          "gust": 17.9,
+          "dir": 138,
           "models": {
-            "ncep_hrrr_conus": 10.1,
-            "ecmwf_ifs025": 8.4,
-            "gfs_seamless": 10.1
+            "ncep_hrrr_conus": 10.0,
+            "ecmwf_ifs025": 8.9,
+            "gfs_seamless": 10.0
           }
         },
         {
           "time": "2026-12-23T14:00",
-          "speed": 10.3,
-          "gust": 20.2,
-          "dir": 149,
+          "speed": 8.1,
+          "gust": 17.5,
+          "dir": 137,
           "models": {
-            "ncep_hrrr_conus": 10.3,
-            "ecmwf_ifs025": 8.5,
-            "gfs_seamless": 10.3
+            "ncep_hrrr_conus": 8.1,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 8.1
           }
         },
         {
           "time": "2026-12-23T15:00",
-          "speed": 9.1,
-          "gust": 22.4,
-          "dir": 150,
+          "speed": 7.4,
+          "gust": 15.9,
+          "dir": 151,
           "models": {
-            "ncep_hrrr_conus": 9.1,
+            "ncep_hrrr_conus": 7.4,
             "ecmwf_ifs025": 8.7,
-            "gfs_seamless": 9.1
+            "gfs_seamless": 7.4
           }
         },
         {
           "time": "2026-12-23T16:00",
-          "speed": 7.3,
-          "gust": 15.4,
-          "dir": 144,
+          "speed": 5.5,
+          "gust": 12.6,
+          "dir": 138,
           "models": {
-            "ncep_hrrr_conus": 7.3,
-            "ecmwf_ifs025": 8.9,
-            "gfs_seamless": 7.3
+            "ncep_hrrr_conus": 5.5,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 5.5
           }
         },
         {
           "time": "2026-12-23T17:00",
-          "speed": 6.6,
-          "gust": 13.0,
-          "dir": 144,
+          "speed": 4.6,
+          "gust": 10.5,
+          "dir": 139,
           "models": {
-            "ncep_hrrr_conus": 6.6,
-            "ecmwf_ifs025": 9.3,
-            "gfs_seamless": 6.6
+            "ncep_hrrr_conus": 4.6,
+            "ecmwf_ifs025": 9.5,
+            "gfs_seamless": 4.6
           }
         },
         {
           "time": "2026-12-23T18:00",
-          "speed": 6.5,
-          "gust": 15.9,
-          "dir": 150,
+          "speed": 5.6,
+          "gust": 12.4,
+          "dir": 140,
           "models": {
-            "ncep_hrrr_conus": 6.5,
-            "ecmwf_ifs025": 9.7,
-            "gfs_seamless": 6.5
+            "ncep_hrrr_conus": 5.6,
+            "ecmwf_ifs025": 10.3,
+            "gfs_seamless": 5.6
           }
         },
         {
           "time": "2026-12-23T19:00",
-          "speed": 10.8,
-          "gust": 19.2,
-          "dir": 160,
+          "speed": 6.9,
+          "gust": 16.1,
+          "dir": 151,
           "models": {
-            "ncep_hrrr_conus": 10.8,
-            "ecmwf_ifs025": 10.2,
-            "gfs_seamless": 10.8
+            "ncep_hrrr_conus": 6.9,
+            "ecmwf_ifs025": 10.9,
+            "gfs_seamless": 6.9
           }
         },
         {
           "time": "2026-12-23T20:00",
-          "speed": 10.3,
-          "gust": 18.1,
-          "dir": 154,
+          "speed": 8.8,
+          "gust": 17.9,
+          "dir": 153,
           "models": {
-            "ncep_hrrr_conus": 10.3,
-            "ecmwf_ifs025": 10.6,
-            "gfs_seamless": 10.3
+            "ncep_hrrr_conus": 8.8,
+            "ecmwf_ifs025": 11.3,
+            "gfs_seamless": 8.8
           }
         },
         {
           "time": "2026-12-23T21:00",
-          "speed": 9.3,
-          "gust": 16.7,
-          "dir": 151,
+          "speed": 9.7,
+          "gust": 17.1,
+          "dir": 158,
           "models": {
-            "ncep_hrrr_conus": 9.3,
-            "ecmwf_ifs025": 11.2,
-            "gfs_seamless": 9.3
+            "ncep_hrrr_conus": 9.7,
+            "ecmwf_ifs025": 11.6,
+            "gfs_seamless": 9.7
           }
         },
         {
           "time": "2026-12-23T22:00",
-          "speed": 10.4,
-          "gust": 18.3,
-          "dir": 146,
+          "speed": 10.0,
+          "gust": 17.9,
+          "dir": 154,
           "models": {
-            "ncep_hrrr_conus": 10.4,
-            "ecmwf_ifs025": 11.8,
-            "gfs_seamless": 10.4
+            "ncep_hrrr_conus": 10.0,
+            "ecmwf_ifs025": 11.9,
+            "gfs_seamless": 10.0
           }
         },
         {
           "time": "2026-12-23T23:00",
-          "speed": 11.1,
-          "gust": 22.2,
-          "dir": 143,
+          "speed": 11.6,
+          "gust": 22.0,
+          "dir": 146,
           "models": {
-            "ncep_hrrr_conus": 11.1,
-            "ecmwf_ifs025": 12.7,
-            "gfs_seamless": 11.1
+            "ncep_hrrr_conus": 11.6,
+            "ecmwf_ifs025": 12.1,
+            "gfs_seamless": 11.6
           }
         }
       ],
       "summary": {
-        "avg_speed": 8.7,
-        "max_gust": 22.5,
-        "dir_start": 135,
-        "dir_end": 150,
-        "veer": 15,
+        "avg_speed": 7.1,
+        "max_gust": 17.9,
+        "dir_start": 140,
+        "dir_end": 153,
+        "veer": 13,
         "model_avgs": {
-          "ncep_hrrr_conus": 8.7,
-          "ecmwf_ifs025": 8.7,
-          "gfs_seamless": 8.7
+          "ncep_hrrr_conus": 7.1,
+          "ecmwf_ifs025": 10.8,
+          "gfs_seamless": 7.1
         },
-        "spread": 0.0
+        "spread": 3.7
       }
     },
     {
@@ -2080,7 +2052,7 @@
           "dir": 73,
           "models": {
             "ncep_hrrr_conus": 0.7,
-            "ecmwf_ifs025": 6.6,
+            "ecmwf_ifs025": 6.4,
             "gfs_seamless": 0.7
           }
         },
@@ -2124,7 +2096,7 @@
           "dir": 109,
           "models": {
             "ncep_hrrr_conus": 3.5,
-            "ecmwf_ifs025": 6.8,
+            "ecmwf_ifs025": 7.0,
             "gfs_seamless": 3.5
           }
         },
@@ -2135,7 +2107,7 @@
           "dir": 95,
           "models": {
             "ncep_hrrr_conus": 2.0,
-            "ecmwf_ifs025": 7.0,
+            "ecmwf_ifs025": 7.2,
             "gfs_seamless": 2.0
           }
         },
@@ -2157,7 +2129,7 @@
           "dir": 135,
           "models": {
             "ncep_hrrr_conus": 7.7,
-            "ecmwf_ifs025": 7.7,
+            "ecmwf_ifs025": 7.4,
             "gfs_seamless": 7.7
           }
         },
@@ -2168,7 +2140,7 @@
           "dir": 136,
           "models": {
             "ncep_hrrr_conus": 7.6,
-            "ecmwf_ifs025": 8.1,
+            "ecmwf_ifs025": 7.7,
             "gfs_seamless": 7.6
           }
         },
@@ -2179,155 +2151,155 @@
           "dir": 143,
           "models": {
             "ncep_hrrr_conus": 10.4,
-            "ecmwf_ifs025": 8.2,
+            "ecmwf_ifs025": 8.1,
             "gfs_seamless": 10.4
           }
         },
         {
           "time": "2026-12-23T12:00",
-          "speed": 10.3,
-          "gust": 22.7,
-          "dir": 149,
+          "speed": 7.6,
+          "gust": 18.3,
+          "dir": 136,
           "models": {
-            "ncep_hrrr_conus": 10.3,
-            "ecmwf_ifs025": 8.2,
-            "gfs_seamless": 10.3
+            "ncep_hrrr_conus": 7.6,
+            "ecmwf_ifs025": 8.7,
+            "gfs_seamless": 7.6
           }
         },
         {
           "time": "2026-12-23T13:00",
-          "speed": 10.2,
-          "gust": 21.4,
-          "dir": 145,
+          "speed": 10.0,
+          "gust": 18.5,
+          "dir": 135,
           "models": {
-            "ncep_hrrr_conus": 10.2,
-            "ecmwf_ifs025": 8.4,
-            "gfs_seamless": 10.2
+            "ncep_hrrr_conus": 10.0,
+            "ecmwf_ifs025": 8.9,
+            "gfs_seamless": 10.0
           }
         },
         {
           "time": "2026-12-23T14:00",
-          "speed": 10.6,
-          "gust": 20.8,
-          "dir": 148,
+          "speed": 8.5,
+          "gust": 18.1,
+          "dir": 136,
           "models": {
-            "ncep_hrrr_conus": 10.6,
-            "ecmwf_ifs025": 8.5,
-            "gfs_seamless": 10.6
+            "ncep_hrrr_conus": 8.5,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 8.5
           }
         },
         {
           "time": "2026-12-23T15:00",
-          "speed": 9.2,
-          "gust": 19.2,
-          "dir": 149,
+          "speed": 7.4,
+          "gust": 16.5,
+          "dir": 147,
           "models": {
-            "ncep_hrrr_conus": 9.2,
+            "ncep_hrrr_conus": 7.4,
             "ecmwf_ifs025": 8.7,
-            "gfs_seamless": 9.2
+            "gfs_seamless": 7.4
           }
         },
         {
           "time": "2026-12-23T16:00",
-          "speed": 7.9,
-          "gust": 15.7,
-          "dir": 144,
+          "speed": 5.8,
+          "gust": 13.0,
+          "dir": 139,
           "models": {
-            "ncep_hrrr_conus": 7.9,
-            "ecmwf_ifs025": 8.9,
-            "gfs_seamless": 7.9
+            "ncep_hrrr_conus": 5.8,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 5.8
           }
         },
         {
           "time": "2026-12-23T17:00",
-          "speed": 7.2,
-          "gust": 13.2,
-          "dir": 147,
+          "speed": 4.9,
+          "gust": 10.7,
+          "dir": 140,
           "models": {
-            "ncep_hrrr_conus": 7.2,
-            "ecmwf_ifs025": 9.3,
-            "gfs_seamless": 7.2
+            "ncep_hrrr_conus": 4.9,
+            "ecmwf_ifs025": 9.5,
+            "gfs_seamless": 4.9
           }
         },
         {
           "time": "2026-12-23T18:00",
-          "speed": 8.6,
-          "gust": 17.7,
-          "dir": 163,
+          "speed": 5.8,
+          "gust": 13.0,
+          "dir": 149,
           "models": {
-            "ncep_hrrr_conus": 8.6,
-            "ecmwf_ifs025": 9.7,
-            "gfs_seamless": 8.6
+            "ncep_hrrr_conus": 5.8,
+            "ecmwf_ifs025": 10.3,
+            "gfs_seamless": 5.8
           }
         },
         {
           "time": "2026-12-23T19:00",
-          "speed": 11.9,
-          "gust": 19.6,
-          "dir": 161,
+          "speed": 8.0,
+          "gust": 17.1,
+          "dir": 157,
           "models": {
-            "ncep_hrrr_conus": 11.9,
-            "ecmwf_ifs025": 10.2,
-            "gfs_seamless": 11.9
+            "ncep_hrrr_conus": 8.0,
+            "ecmwf_ifs025": 10.9,
+            "gfs_seamless": 8.0
           }
         },
         {
           "time": "2026-12-23T20:00",
-          "speed": 10.7,
-          "gust": 18.5,
-          "dir": 154,
+          "speed": 10.5,
+          "gust": 18.9,
+          "dir": 157,
           "models": {
-            "ncep_hrrr_conus": 10.7,
-            "ecmwf_ifs025": 10.6,
-            "gfs_seamless": 10.7
+            "ncep_hrrr_conus": 10.5,
+            "ecmwf_ifs025": 11.3,
+            "gfs_seamless": 10.5
           }
         },
         {
           "time": "2026-12-23T21:00",
-          "speed": 10.2,
-          "gust": 17.3,
-          "dir": 153,
+          "speed": 10.4,
+          "gust": 17.7,
+          "dir": 157,
           "models": {
-            "ncep_hrrr_conus": 10.2,
-            "ecmwf_ifs025": 11.2,
-            "gfs_seamless": 10.2
+            "ncep_hrrr_conus": 10.4,
+            "ecmwf_ifs025": 11.6,
+            "gfs_seamless": 10.4
           }
         },
         {
           "time": "2026-12-23T22:00",
-          "speed": 11.0,
-          "gust": 19.0,
-          "dir": 147,
+          "speed": 10.9,
+          "gust": 18.7,
+          "dir": 153,
           "models": {
-            "ncep_hrrr_conus": 11.0,
-            "ecmwf_ifs025": 11.8,
-            "gfs_seamless": 11.0
+            "ncep_hrrr_conus": 10.9,
+            "ecmwf_ifs025": 11.9,
+            "gfs_seamless": 10.9
           }
         },
         {
           "time": "2026-12-23T23:00",
           "speed": 11.7,
-          "gust": 22.9,
-          "dir": 143,
+          "gust": 22.2,
+          "dir": 147,
           "models": {
             "ncep_hrrr_conus": 11.7,
-            "ecmwf_ifs025": 12.7,
+            "ecmwf_ifs025": 12.1,
             "gfs_seamless": 11.7
           }
         }
       ],
       "summary": {
-        "avg_speed": 9.1,
-        "max_gust": 22.7,
-        "dir_start": 136,
-        "dir_end": 163,
-        "veer": 27,
+        "avg_speed": 8.1,
+        "max_gust": 18.9,
+        "dir_start": 149,
+        "dir_end": 157,
+        "veer": 8,
         "model_avgs": {
-          "ncep_hrrr_conus": 9.1,
-          "ecmwf_ifs025": 8.7,
-          "gfs_seamless": 9.1
+          "ncep_hrrr_conus": 8.1,
+          "ecmwf_ifs025": 10.8,
+          "gfs_seamless": 8.1
         },
-        "spread": 0.4
+        "spread": 2.7
       }
     },
     {
@@ -2365,7 +2337,7 @@
           "dir": 167,
           "models": {
             "ncep_hrrr_conus": 1.6,
-            "ecmwf_ifs025": 6.6,
+            "ecmwf_ifs025": 6.4,
             "gfs_seamless": 1.6
           }
         },
@@ -2409,7 +2381,7 @@
           "dir": 103,
           "models": {
             "ncep_hrrr_conus": 3.9,
-            "ecmwf_ifs025": 6.8,
+            "ecmwf_ifs025": 7.0,
             "gfs_seamless": 3.9
           }
         },
@@ -2420,7 +2392,7 @@
           "dir": 90,
           "models": {
             "ncep_hrrr_conus": 3.4,
-            "ecmwf_ifs025": 7.0,
+            "ecmwf_ifs025": 7.2,
             "gfs_seamless": 3.4
           }
         },
@@ -2442,7 +2414,7 @@
           "dir": 137,
           "models": {
             "ncep_hrrr_conus": 9.1,
-            "ecmwf_ifs025": 7.7,
+            "ecmwf_ifs025": 7.4,
             "gfs_seamless": 9.1
           }
         },
@@ -2453,7 +2425,7 @@
           "dir": 137,
           "models": {
             "ncep_hrrr_conus": 8.1,
-            "ecmwf_ifs025": 8.1,
+            "ecmwf_ifs025": 7.7,
             "gfs_seamless": 8.1
           }
         },
@@ -2464,155 +2436,155 @@
           "dir": 141,
           "models": {
             "ncep_hrrr_conus": 9.9,
-            "ecmwf_ifs025": 8.2,
+            "ecmwf_ifs025": 8.1,
             "gfs_seamless": 9.9
           }
         },
         {
           "time": "2026-12-23T12:00",
-          "speed": 10.1,
-          "gust": 22.7,
-          "dir": 147,
+          "speed": 7.9,
+          "gust": 18.3,
+          "dir": 137,
           "models": {
-            "ncep_hrrr_conus": 10.1,
-            "ecmwf_ifs025": 8.2,
-            "gfs_seamless": 10.1
+            "ncep_hrrr_conus": 7.9,
+            "ecmwf_ifs025": 8.7,
+            "gfs_seamless": 7.9
           }
         },
         {
           "time": "2026-12-23T13:00",
           "speed": 9.7,
-          "gust": 21.4,
-          "dir": 145,
+          "gust": 18.9,
+          "dir": 135,
           "models": {
             "ncep_hrrr_conus": 9.7,
-            "ecmwf_ifs025": 8.4,
+            "ecmwf_ifs025": 8.9,
             "gfs_seamless": 9.7
           }
         },
         {
           "time": "2026-12-23T14:00",
-          "speed": 9.8,
-          "gust": 20.8,
-          "dir": 147,
+          "speed": 7.9,
+          "gust": 18.1,
+          "dir": 134,
           "models": {
-            "ncep_hrrr_conus": 9.8,
-            "ecmwf_ifs025": 8.5,
-            "gfs_seamless": 9.8
+            "ncep_hrrr_conus": 7.9,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 7.9
           }
         },
         {
           "time": "2026-12-23T15:00",
-          "speed": 9.2,
-          "gust": 19.6,
-          "dir": 150,
+          "speed": 7.4,
+          "gust": 16.7,
+          "dir": 147,
           "models": {
-            "ncep_hrrr_conus": 9.2,
+            "ncep_hrrr_conus": 7.4,
             "ecmwf_ifs025": 8.7,
-            "gfs_seamless": 9.2
+            "gfs_seamless": 7.4
           }
         },
         {
           "time": "2026-12-23T16:00",
-          "speed": 8.5,
-          "gust": 16.3,
-          "dir": 143,
+          "speed": 6.6,
+          "gust": 13.4,
+          "dir": 138,
           "models": {
-            "ncep_hrrr_conus": 8.5,
-            "ecmwf_ifs025": 8.9,
-            "gfs_seamless": 8.5
+            "ncep_hrrr_conus": 6.6,
+            "ecmwf_ifs025": 8.8,
+            "gfs_seamless": 6.6
           }
         },
         {
           "time": "2026-12-23T17:00",
-          "speed": 8.1,
-          "gust": 14.0,
-          "dir": 148,
+          "speed": 5.6,
+          "gust": 10.9,
+          "dir": 140,
           "models": {
-            "ncep_hrrr_conus": 8.1,
-            "ecmwf_ifs025": 9.3,
-            "gfs_seamless": 8.1
+            "ncep_hrrr_conus": 5.6,
+            "ecmwf_ifs025": 9.5,
+            "gfs_seamless": 5.6
           }
         },
         {
           "time": "2026-12-23T18:00",
-          "speed": 9.8,
-          "gust": 18.3,
-          "dir": 165,
+          "speed": 6.7,
+          "gust": 13.4,
+          "dir": 150,
           "models": {
-            "ncep_hrrr_conus": 9.8,
-            "ecmwf_ifs025": 9.7,
-            "gfs_seamless": 9.8
+            "ncep_hrrr_conus": 6.7,
+            "ecmwf_ifs025": 10.3,
+            "gfs_seamless": 6.7
           }
         },
         {
           "time": "2026-12-23T19:00",
-          "speed": 12.9,
-          "gust": 20.2,
-          "dir": 159,
+          "speed": 9.3,
+          "gust": 17.5,
+          "dir": 157,
           "models": {
-            "ncep_hrrr_conus": 12.9,
-            "ecmwf_ifs025": 10.2,
-            "gfs_seamless": 12.9
+            "ncep_hrrr_conus": 9.3,
+            "ecmwf_ifs025": 10.9,
+            "gfs_seamless": 9.3
           }
         },
         {
           "time": "2026-12-23T20:00",
-          "speed": 12.2,
-          "gust": 19.2,
-          "dir": 153,
-          "models": {
-            "ncep_hrrr_conus": 12.2,
-            "ecmwf_ifs025": 10.6,
-            "gfs_seamless": 12.2
-          }
-        },
-        {
-          "time": "2026-12-23T21:00",
-          "speed": 11.4,
-          "gust": 18.1,
-          "dir": 151,
-          "models": {
-            "ncep_hrrr_conus": 11.4,
-            "ecmwf_ifs025": 11.2,
-            "gfs_seamless": 11.4
-          }
-        },
-        {
-          "time": "2026-12-23T22:00",
           "speed": 12.0,
-          "gust": 19.2,
-          "dir": 145,
+          "gust": 19.4,
+          "dir": 157,
           "models": {
             "ncep_hrrr_conus": 12.0,
-            "ecmwf_ifs025": 11.8,
+            "ecmwf_ifs025": 11.3,
             "gfs_seamless": 12.0
           }
         },
         {
-          "time": "2026-12-23T23:00",
-          "speed": 12.3,
-          "gust": 19.8,
-          "dir": 141,
+          "time": "2026-12-23T21:00",
+          "speed": 11.2,
+          "gust": 17.7,
+          "dir": 155,
           "models": {
-            "ncep_hrrr_conus": 12.3,
-            "ecmwf_ifs025": 12.7,
-            "gfs_seamless": 12.3
+            "ncep_hrrr_conus": 11.2,
+            "ecmwf_ifs025": 11.6,
+            "gfs_seamless": 11.2
+          }
+        },
+        {
+          "time": "2026-12-23T22:00",
+          "speed": 11.5,
+          "gust": 18.5,
+          "dir": 153,
+          "models": {
+            "ncep_hrrr_conus": 11.5,
+            "ecmwf_ifs025": 11.9,
+            "gfs_seamless": 11.5
+          }
+        },
+        {
+          "time": "2026-12-23T23:00",
+          "speed": 12.6,
+          "gust": 19.2,
+          "dir": 144,
+          "models": {
+            "ncep_hrrr_conus": 12.6,
+            "ecmwf_ifs025": 12.1,
+            "gfs_seamless": 12.6
           }
         }
       ],
       "summary": {
-        "avg_speed": 9.2,
-        "max_gust": 22.7,
-        "dir_start": 137,
-        "dir_end": 165,
-        "veer": 28,
+        "avg_speed": 9.3,
+        "max_gust": 19.4,
+        "dir_start": 150,
+        "dir_end": 157,
+        "veer": 7,
         "model_avgs": {
-          "ncep_hrrr_conus": 9.2,
-          "ecmwf_ifs025": 8.7,
-          "gfs_seamless": 9.2
+          "ncep_hrrr_conus": 9.3,
+          "ecmwf_ifs025": 10.8,
+          "gfs_seamless": 9.3
         },
-        "spread": 0.5
+        "spread": 1.5
       }
     }
   ],
@@ -3513,14 +3485,273 @@
           "gust": 13.41,
           "dir": 134.0,
           "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 12:42",
+          "speed": 8.16,
+          "gust": 12.25,
+          "dir": 129.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 12:48",
+          "speed": 8.75,
+          "gust": 13.8,
+          "dir": 119.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 12:54",
+          "speed": 8.16,
+          "gust": 14.19,
+          "dir": 126.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:00",
+          "speed": 10.3,
+          "gust": 12.83,
+          "dir": 130.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:06",
+          "speed": 9.72,
+          "gust": 13.8,
+          "dir": 128.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:12",
+          "speed": 10.89,
+          "gust": 16.91,
+          "dir": 112.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 13:18",
+          "speed": 12.25,
+          "gust": 14.58,
+          "dir": 114.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 13:24",
+          "speed": 10.89,
+          "gust": 15.55,
+          "dir": 121.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 13:30",
+          "speed": 10.5,
+          "gust": 14.19,
+          "dir": 116.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 13:36",
+          "speed": 11.27,
+          "gust": 14.97,
+          "dir": 120.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 13:42",
+          "speed": 10.3,
+          "gust": 16.91,
+          "dir": 119.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 13:48",
+          "speed": 10.11,
+          "gust": 16.13,
+          "dir": 118.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 13:54",
+          "speed": 11.86,
+          "gust": 15.36,
+          "dir": 118.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:00",
+          "speed": 12.83,
+          "gust": 16.13,
+          "dir": 118.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:06",
+          "speed": 11.47,
+          "gust": 16.72,
+          "dir": 113.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:12",
+          "speed": 10.3,
+          "gust": 15.94,
+          "dir": 119.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:18",
+          "speed": 10.11,
+          "gust": 14.97,
+          "dir": 112.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:24",
+          "speed": 9.91,
+          "gust": 13.02,
+          "dir": 113.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:30",
+          "speed": 11.08,
+          "gust": 13.61,
+          "dir": 119.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:36",
+          "speed": 11.86,
+          "gust": 15.16,
+          "dir": 116.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:42",
+          "speed": 10.11,
+          "gust": 14.38,
+          "dir": 116.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:48",
+          "speed": 11.66,
+          "gust": 14.38,
+          "dir": 114.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 14:54",
+          "speed": 11.66,
+          "gust": 14.97,
+          "dir": 116.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:00",
+          "speed": 11.27,
+          "gust": 14.58,
+          "dir": 118.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:06",
+          "speed": 11.66,
+          "gust": 14.97,
+          "dir": 116.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:12",
+          "speed": 10.5,
+          "gust": 14.0,
+          "dir": 111.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:18",
+          "speed": 10.11,
+          "gust": 14.77,
+          "dir": 112.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:24",
+          "speed": 9.33,
+          "gust": 14.38,
+          "dir": 112.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:30",
+          "speed": 9.91,
+          "gust": 11.66,
+          "dir": 111.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:36",
+          "speed": 9.14,
+          "gust": 13.61,
+          "dir": 118.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:42",
+          "speed": 9.91,
+          "gust": 11.66,
+          "dir": 118.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:48",
+          "speed": 9.72,
+          "gust": 12.05,
+          "dir": 117.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 15:54",
+          "speed": 9.33,
+          "gust": 13.41,
+          "dir": 113.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 16:00",
+          "speed": 9.91,
+          "gust": 14.19,
+          "dir": 110.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 16:06",
+          "speed": 10.69,
+          "gust": 14.77,
+          "dir": 114.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 16:12",
+          "speed": 10.5,
+          "gust": 13.8,
+          "dir": 115.0,
+          "dir_txt": "ESE"
+        },
+        {
+          "time": "2026-12-23 16:18",
+          "speed": 10.11,
+          "gust": 13.22,
+          "dir": 111.0,
+          "dir_txt": "ESE"
         }
       ],
       "latest": {
-        "time": "2026-12-23 12:36",
-        "speed": 9.52,
-        "gust": 13.41,
-        "dir": 134.0,
-        "dir_txt": "SE"
+        "time": "2026-12-23 16:18",
+        "speed": 10.11,
+        "gust": 13.22,
+        "dir": 111.0,
+        "dir_txt": "ESE"
       }
     },
     {
@@ -4419,13 +4650,272 @@
           "gust": 16.52,
           "dir": 134.0,
           "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 12:42",
+          "speed": 15.75,
+          "gust": 18.27,
+          "dir": 139.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 12:48",
+          "speed": 12.83,
+          "gust": 16.52,
+          "dir": 132.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 12:54",
+          "speed": 12.83,
+          "gust": 14.38,
+          "dir": 141.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:00",
+          "speed": 11.66,
+          "gust": 14.38,
+          "dir": 140.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:06",
+          "speed": 10.89,
+          "gust": 12.83,
+          "dir": 136.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:12",
+          "speed": 11.66,
+          "gust": 14.38,
+          "dir": 131.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:18",
+          "speed": 9.91,
+          "gust": 12.64,
+          "dir": 130.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:24",
+          "speed": 10.69,
+          "gust": 12.05,
+          "dir": 131.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:30",
+          "speed": 11.66,
+          "gust": 14.97,
+          "dir": 139.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:36",
+          "speed": 11.08,
+          "gust": 13.02,
+          "dir": 142.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:42",
+          "speed": 12.64,
+          "gust": 13.8,
+          "dir": 141.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:48",
+          "speed": 12.44,
+          "gust": 14.19,
+          "dir": 138.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 13:54",
+          "speed": 14.0,
+          "gust": 15.55,
+          "dir": 133.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:00",
+          "speed": 12.83,
+          "gust": 15.55,
+          "dir": 139.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:06",
+          "speed": 13.41,
+          "gust": 14.97,
+          "dir": 138.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:12",
+          "speed": 12.44,
+          "gust": 15.36,
+          "dir": 136.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:18",
+          "speed": 13.61,
+          "gust": 15.36,
+          "dir": 135.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:24",
+          "speed": 14.0,
+          "gust": 15.16,
+          "dir": 134.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:30",
+          "speed": 14.19,
+          "gust": 15.36,
+          "dir": 136.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:36",
+          "speed": 13.02,
+          "gust": 15.16,
+          "dir": 137.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:42",
+          "speed": 12.83,
+          "gust": 14.19,
+          "dir": 138.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:48",
+          "speed": 12.64,
+          "gust": 14.77,
+          "dir": 137.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 14:54",
+          "speed": 13.41,
+          "gust": 15.16,
+          "dir": 131.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:00",
+          "speed": 12.44,
+          "gust": 14.38,
+          "dir": 129.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:06",
+          "speed": 11.86,
+          "gust": 14.58,
+          "dir": 133.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:12",
+          "speed": 11.86,
+          "gust": 13.22,
+          "dir": 134.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:18",
+          "speed": 12.25,
+          "gust": 13.41,
+          "dir": 140.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:24",
+          "speed": 10.89,
+          "gust": 13.61,
+          "dir": 146.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:30",
+          "speed": 11.27,
+          "gust": 13.22,
+          "dir": 143.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:36",
+          "speed": 12.05,
+          "gust": 13.41,
+          "dir": 146.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 15:42",
+          "speed": 10.69,
+          "gust": 13.8,
+          "dir": 153.0,
+          "dir_txt": "SSE"
+        },
+        {
+          "time": "2026-12-23 15:48",
+          "speed": 8.94,
+          "gust": 12.25,
+          "dir": 157.0,
+          "dir_txt": "SSE"
+        },
+        {
+          "time": "2026-12-23 15:54",
+          "speed": 6.61,
+          "gust": 9.33,
+          "dir": 158.0,
+          "dir_txt": "SSE"
+        },
+        {
+          "time": "2026-12-23 16:00",
+          "speed": 7.19,
+          "gust": 9.33,
+          "dir": 153.0,
+          "dir_txt": "SSE"
+        },
+        {
+          "time": "2026-12-23 16:06",
+          "speed": 7.19,
+          "gust": 8.16,
+          "dir": 145.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 16:12",
+          "speed": 7.39,
+          "gust": 9.91,
+          "dir": 143.0,
+          "dir_txt": "SE"
+        },
+        {
+          "time": "2026-12-23 16:18",
+          "speed": 7.0,
+          "gust": 8.36,
+          "dir": 141.0,
+          "dir_txt": "SE"
         }
       ],
       "latest": {
-        "time": "2026-12-23 12:36",
-        "speed": 14.97,
-        "gust": 16.52,
-        "dir": 134.0,
+        "time": "2026-12-23 16:18",
+        "speed": 7.0,
+        "gust": 8.36,
+        "dir": 141.0,
         "dir_txt": "SE"
       }
     }
@@ -4436,69 +4926,69 @@
     "note": "What's arriving from the south / open-ocean context.",
     "latest": null,
     "latest_any": {
-      "time": "2026-12-23 17:00 UTC",
+      "time": "2026-12-23 21:00 UTC",
       "dir": null,
       "speed": null,
       "gust": null,
-      "wave_dir": 148.0
+      "wave_dir": 159.0
     },
     "wind_available": false,
     "recent": [
       {
-        "time": "2026-12-23 17:00 UTC",
+        "time": "2026-12-23 21:00 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
-        "wave_dir": 148.0
+        "wave_dir": 159.0
       },
       {
-        "time": "2026-12-23 16:30 UTC",
+        "time": "2026-12-23 20:30 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
-        "wave_dir": 143.0
+        "wave_dir": 152.0
       },
       {
-        "time": "2026-12-23 16:00 UTC",
+        "time": "2026-12-23 20:00 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
-        "wave_dir": 148.0
+        "wave_dir": 166.0
       },
       {
-        "time": "2026-12-23 15:30 UTC",
+        "time": "2026-12-23 19:30 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
-        "wave_dir": 146.0
+        "wave_dir": 151.0
       },
       {
-        "time": "2026-12-23 15:00 UTC",
+        "time": "2026-12-23 19:00 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
-        "wave_dir": 146.0
+        "wave_dir": 165.0
       },
       {
-        "time": "2026-12-23 14:30 UTC",
+        "time": "2026-12-23 18:30 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
-        "wave_dir": 149.0
+        "wave_dir": 156.0
       },
       {
-        "time": "2026-12-23 14:00 UTC",
+        "time": "2026-12-23 18:00 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
         "wave_dir": 157.0
       },
       {
-        "time": "2026-12-23 13:30 UTC",
+        "time": "2026-12-23 17:30 UTC",
         "dir": null,
         "speed": null,
         "gust": null,
-        "wave_dir": 152.0
+        "wave_dir": 158.0
       }
     ]
   },
@@ -4516,11 +5006,15 @@
       "09",
       "10",
       "11",
-      "12"
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
     ],
-    "obs_mean_kt": 8.8,
-    "model_mean_kt": 4.6,
-    "ratio": 1.92,
+    "obs_mean_kt": 9.2,
+    "model_mean_kt": 5.2,
+    "ratio": 1.78,
     "note": "obs materially STRONGER than model \u2014 lean toward the obs regime"
   },
   "nws": {
@@ -4528,114 +5022,6 @@
     "hourly": [
       {
         "number": 1,
-        "name": "",
-        "startTime": "2026-12-23T12:00:00-05:00",
-        "endTime": "2026-12-23T13:00:00-05:00",
-        "isDaytime": true,
-        "temperature": 51,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 1
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": 7.222222222222222
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 80
-        },
-        "windSpeed": "13 mph",
-        "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": ""
-      },
-      {
-        "number": 2,
-        "name": "",
-        "startTime": "2026-12-23T13:00:00-05:00",
-        "endTime": "2026-12-23T14:00:00-05:00",
-        "isDaytime": true,
-        "temperature": 52,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 1
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": 7.777777777777778
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 80
-        },
-        "windSpeed": "13 mph",
-        "windDirection": "S",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": ""
-      },
-      {
-        "number": 3,
-        "name": "",
-        "startTime": "2026-12-23T14:00:00-05:00",
-        "endTime": "2026-12-23T15:00:00-05:00",
-        "isDaytime": true,
-        "temperature": 54,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 1
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": 7.777777777777778
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 74
-        },
-        "windSpeed": "13 mph",
-        "windDirection": "S",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": ""
-      },
-      {
-        "number": 4,
-        "name": "",
-        "startTime": "2026-12-23T15:00:00-05:00",
-        "endTime": "2026-12-23T16:00:00-05:00",
-        "isDaytime": true,
-        "temperature": 54,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 1
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": 8.333333333333334
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 77
-        },
-        "windSpeed": "13 mph",
-        "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": ""
-      },
-      {
-        "number": 5,
         "name": "",
         "startTime": "2026-12-23T16:00:00-05:00",
         "endTime": "2026-12-23T17:00:00-05:00",
@@ -4645,51 +5031,51 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 2
+          "value": 0
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 8.333333333333334
+          "value": 9.444444444444445
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 77
+          "value": 83
         },
-        "windSpeed": "13 mph",
+        "windSpeed": "14 mph",
         "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small",
+        "shortForecast": "Cloudy",
         "detailedForecast": ""
       },
       {
-        "number": 6,
+        "number": 2,
         "name": "",
         "startTime": "2026-12-23T17:00:00-05:00",
         "endTime": "2026-12-23T18:00:00-05:00",
         "isDaytime": true,
-        "temperature": 55,
+        "temperature": 54,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 2
+          "value": 0
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 8.88888888888889
+          "value": 10
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 77
+          "value": 86
         },
         "windSpeed": "14 mph",
         "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small",
+        "shortForecast": "Cloudy",
         "detailedForecast": ""
       },
       {
-        "number": 7,
+        "number": 3,
         "name": "",
         "startTime": "2026-12-23T18:00:00-05:00",
         "endTime": "2026-12-23T19:00:00-05:00",
@@ -4699,15 +5085,15 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 2
+          "value": 0
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 9.444444444444445
+          "value": 10.555555555555555
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 93
         },
         "windSpeed": "14 mph",
         "windDirection": "SE",
@@ -4716,61 +5102,61 @@
         "detailedForecast": ""
       },
       {
-        "number": 8,
+        "number": 4,
         "name": "",
         "startTime": "2026-12-23T19:00:00-05:00",
         "endTime": "2026-12-23T20:00:00-05:00",
         "isDaytime": false,
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 4
+          "value": 2
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 9.444444444444445
+          "value": 10.555555555555555
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 90
         },
         "windSpeed": "15 mph",
         "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+        "shortForecast": "Cloudy",
         "detailedForecast": ""
       },
       {
-        "number": 9,
+        "number": 5,
         "name": "",
         "startTime": "2026-12-23T20:00:00-05:00",
         "endTime": "2026-12-23T21:00:00-05:00",
         "isDaytime": false,
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 5
+          "value": 2
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 10
+          "value": 11.11111111111111
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 89
+          "value": 93
         },
         "windSpeed": "16 mph",
         "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+        "shortForecast": "Cloudy",
         "detailedForecast": ""
       },
       {
-        "number": 10,
+        "number": 6,
         "name": "",
         "startTime": "2026-12-23T21:00:00-05:00",
         "endTime": "2026-12-23T22:00:00-05:00",
@@ -4780,24 +5166,24 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 6
+          "value": 3
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 10
+          "value": 11.11111111111111
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 93
         },
         "windSpeed": "17 mph",
         "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-        "shortForecast": "Mostly Cloudy",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+        "shortForecast": "Cloudy",
         "detailedForecast": ""
       },
       {
-        "number": 11,
+        "number": 7,
         "name": "",
         "startTime": "2026-12-23T22:00:00-05:00",
         "endTime": "2026-12-23T23:00:00-05:00",
@@ -4807,15 +5193,15 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 6
+          "value": 3
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 10.555555555555555
+          "value": 11.11111111111111
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 90
         },
         "windSpeed": "18 mph",
         "windDirection": "SE",
@@ -4824,7 +5210,7 @@
         "detailedForecast": ""
       },
       {
-        "number": 12,
+        "number": 8,
         "name": "",
         "startTime": "2026-12-23T23:00:00-05:00",
         "endTime": "2026-12-24T00:00:00-05:00",
@@ -4838,11 +5224,11 @@
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 10.555555555555555
+          "value": 11.11111111111111
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 90
         },
         "windSpeed": "20 mph",
         "windDirection": "SE",
@@ -4851,7 +5237,7 @@
         "detailedForecast": ""
       },
       {
-        "number": 13,
+        "number": 9,
         "name": "",
         "startTime": "2026-12-24T00:00:00-05:00",
         "endTime": "2026-12-24T01:00:00-05:00",
@@ -4865,20 +5251,20 @@
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 11.11111111111111
+          "value": 11.666666666666666
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 90
         },
-        "windSpeed": "22 mph",
+        "windSpeed": "21 mph",
         "windDirection": "SE",
         "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small",
         "shortForecast": "Cloudy",
         "detailedForecast": ""
       },
       {
-        "number": 14,
+        "number": 10,
         "name": "",
         "startTime": "2026-12-24T01:00:00-05:00",
         "endTime": "2026-12-24T02:00:00-05:00",
@@ -4888,15 +5274,15 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 10
+          "value": 9
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 11.11111111111111
+          "value": 11.666666666666666
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 90
         },
         "windSpeed": "22 mph",
         "windDirection": "SE",
@@ -4905,7 +5291,7 @@
         "detailedForecast": ""
       },
       {
-        "number": 15,
+        "number": 11,
         "name": "",
         "startTime": "2026-12-24T02:00:00-05:00",
         "endTime": "2026-12-24T03:00:00-05:00",
@@ -4915,15 +5301,15 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 12
+          "value": 11
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 11.11111111111111
+          "value": 12.222222222222221
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 93
         },
         "windSpeed": "23 mph",
         "windDirection": "SE",
@@ -4932,7 +5318,7 @@
         "detailedForecast": ""
       },
       {
-        "number": 16,
+        "number": 12,
         "name": "",
         "startTime": "2026-12-24T03:00:00-05:00",
         "endTime": "2026-12-24T04:00:00-05:00",
@@ -4942,24 +5328,24 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 16
+          "value": 14
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 11.666666666666666
+          "value": 12.222222222222221
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 90
         },
         "windSpeed": "25 mph",
         "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small",
-        "shortForecast": "Slight Chance Light Rain",
+        "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small",
+        "shortForecast": "Cloudy",
         "detailedForecast": ""
       },
       {
-        "number": 17,
+        "number": 13,
         "name": "",
         "startTime": "2026-12-24T04:00:00-05:00",
         "endTime": "2026-12-24T05:00:00-05:00",
@@ -4969,15 +5355,15 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 23
+          "value": 17
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 11.666666666666666
+          "value": 12.222222222222221
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 90
         },
         "windSpeed": "26 mph",
         "windDirection": "SE",
@@ -4986,7 +5372,7 @@
         "detailedForecast": ""
       },
       {
-        "number": 18,
+        "number": 14,
         "name": "",
         "startTime": "2026-12-24T05:00:00-05:00",
         "endTime": "2026-12-24T06:00:00-05:00",
@@ -4996,15 +5382,15 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 28
+          "value": 29
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
-          "value": 11.666666666666666
+          "value": 12.777777777777779
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 86
+          "value": 93
         },
         "windSpeed": "28 mph",
         "windDirection": "SE",
@@ -5013,7 +5399,7 @@
         "detailedForecast": ""
       },
       {
-        "number": 19,
+        "number": 15,
         "name": "",
         "startTime": "2026-12-24T06:00:00-05:00",
         "endTime": "2026-12-24T07:00:00-05:00",
@@ -5023,61 +5409,7 @@
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 32
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": 12.222222222222221
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 90
-        },
-        "windSpeed": "29 mph",
-        "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": ""
-      },
-      {
-        "number": 20,
-        "name": "",
-        "startTime": "2026-12-24T07:00:00-05:00",
-        "endTime": "2026-12-24T08:00:00-05:00",
-        "isDaytime": true,
-        "temperature": 57,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 52
-        },
-        "dewpoint": {
-          "unitCode": "wmoUnit:degC",
-          "value": 12.222222222222221
-        },
-        "relativeHumidity": {
-          "unitCode": "wmoUnit:percent",
-          "value": 90
-        },
-        "windSpeed": "30 mph",
-        "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": ""
-      },
-      {
-        "number": 21,
-        "name": "",
-        "startTime": "2026-12-24T08:00:00-05:00",
-        "endTime": "2026-12-24T09:00:00-05:00",
-        "isDaytime": true,
-        "temperature": 58,
-        "temperatureUnit": "F",
-        "temperatureTrend": null,
-        "probabilityOfPrecipitation": {
-          "unitCode": "wmoUnit:percent",
-          "value": 62
+          "value": 41
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
@@ -5085,21 +5417,21 @@
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 90
+          "value": 93
         },
-        "windSpeed": "30 mph",
+        "windSpeed": "29 mph",
         "windDirection": "SE",
-        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small",
-        "shortForecast": "Light Rain Likely",
+        "icon": "https://api.weather.gov/icons/land/day/rain,40?size=small",
+        "shortForecast": "Chance Light Rain",
         "detailedForecast": ""
       },
       {
-        "number": 22,
+        "number": 16,
         "name": "",
-        "startTime": "2026-12-24T09:00:00-05:00",
-        "endTime": "2026-12-24T10:00:00-05:00",
+        "startTime": "2026-12-24T07:00:00-05:00",
+        "endTime": "2026-12-24T08:00:00-05:00",
         "isDaytime": true,
-        "temperature": 58,
+        "temperature": 57,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
@@ -5112,26 +5444,26 @@
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 93
+          "value": 96
         },
         "windSpeed": "30 mph",
-        "windDirection": "S",
+        "windDirection": "SE",
         "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small",
         "shortForecast": "Chance Light Rain",
         "detailedForecast": ""
       },
       {
-        "number": 23,
+        "number": 17,
         "name": "",
-        "startTime": "2026-12-24T10:00:00-05:00",
-        "endTime": "2026-12-24T11:00:00-05:00",
+        "startTime": "2026-12-24T08:00:00-05:00",
+        "endTime": "2026-12-24T09:00:00-05:00",
         "isDaytime": true,
-        "temperature": 58,
+        "temperature": 57,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 70
+          "value": 69
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
@@ -5139,26 +5471,26 @@
         },
         "relativeHumidity": {
           "unitCode": "wmoUnit:percent",
-          "value": 93
+          "value": 96
         },
-        "windSpeed": "30 mph",
+        "windSpeed": "31 mph",
         "windDirection": "SE",
         "icon": "https://api.weather.gov/icons/land/day/rain,70?size=small",
         "shortForecast": "Light Rain Likely",
         "detailedForecast": ""
       },
       {
-        "number": 24,
+        "number": 18,
         "name": "",
-        "startTime": "2026-12-24T11:00:00-05:00",
-        "endTime": "2026-12-24T12:00:00-05:00",
+        "startTime": "2026-12-24T09:00:00-05:00",
+        "endTime": "2026-12-24T10:00:00-05:00",
         "isDaytime": true,
         "temperature": 58,
         "temperatureUnit": "F",
         "temperatureTrend": null,
         "probabilityOfPrecipitation": {
           "unitCode": "wmoUnit:percent",
-          "value": 82
+          "value": 84
         },
         "dewpoint": {
           "unitCode": "wmoUnit:degC",
@@ -5168,9 +5500,171 @@
           "unitCode": "wmoUnit:percent",
           "value": 96
         },
+        "windSpeed": "30 mph",
+        "windDirection": "SE",
+        "icon": "https://api.weather.gov/icons/land/day/rain,80?size=small",
+        "shortForecast": "Light Rain",
+        "detailedForecast": ""
+      },
+      {
+        "number": 19,
+        "name": "",
+        "startTime": "2026-12-24T10:00:00-05:00",
+        "endTime": "2026-12-24T11:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 100
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 13.88888888888889
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 96
+        },
+        "windSpeed": "30 mph",
+        "windDirection": "SE",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small",
+        "shortForecast": "Light Rain",
+        "detailedForecast": ""
+      },
+      {
+        "number": 20,
+        "name": "",
+        "startTime": "2026-12-24T11:00:00-05:00",
+        "endTime": "2026-12-24T12:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 59,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 100
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 14.444444444444445
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 96
+        },
         "windSpeed": "32 mph",
         "windDirection": "S",
-        "icon": "https://api.weather.gov/icons/land/day/rain,80?size=small",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small",
+        "shortForecast": "Light Rain",
+        "detailedForecast": ""
+      },
+      {
+        "number": 21,
+        "name": "",
+        "startTime": "2026-12-24T12:00:00-05:00",
+        "endTime": "2026-12-24T13:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 59,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 100
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 15
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 100
+        },
+        "windSpeed": "35 mph",
+        "windDirection": "S",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small",
+        "shortForecast": "Light Rain",
+        "detailedForecast": ""
+      },
+      {
+        "number": 22,
+        "name": "",
+        "startTime": "2026-12-24T13:00:00-05:00",
+        "endTime": "2026-12-24T14:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 60,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 100
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 15
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 96
+        },
+        "windSpeed": "36 mph",
+        "windDirection": "S",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small",
+        "shortForecast": "Rain",
+        "detailedForecast": ""
+      },
+      {
+        "number": 23,
+        "name": "",
+        "startTime": "2026-12-24T14:00:00-05:00",
+        "endTime": "2026-12-24T15:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 100
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 15
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 93
+        },
+        "windSpeed": "36 mph",
+        "windDirection": "S",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small",
+        "shortForecast": "Rain",
+        "detailedForecast": ""
+      },
+      {
+        "number": 24,
+        "name": "",
+        "startTime": "2026-12-24T15:00:00-05:00",
+        "endTime": "2026-12-24T16:00:00-05:00",
+        "isDaytime": true,
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "temperatureTrend": null,
+        "probabilityOfPrecipitation": {
+          "unitCode": "wmoUnit:percent",
+          "value": 100
+        },
+        "dewpoint": {
+          "unitCode": "wmoUnit:degC",
+          "value": 14.444444444444445
+        },
+        "relativeHumidity": {
+          "unitCode": "wmoUnit:percent",
+          "value": 90
+        },
+        "windSpeed": "36 mph",
+        "windDirection": "S",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small",
         "shortForecast": "Rain",
         "detailedForecast": ""
       }
@@ -5178,23 +5672,23 @@
     "marine": [
       {
         "number": 1,
-        "name": "This Afternoon",
-        "detailedForecast": "SE winds 10 to 15 kt with gusts up to 20 kt. Waves 2 to 3 ft."
-      },
-      {
-        "number": 2,
         "name": "Tonight",
         "detailedForecast": "SE winds 15 to 20 kt, increasing to 20 to 25 kt after midnight. Gusts up to 30 kt. Waves 2 to 4 ft. A chance of rain after midnight."
       },
       {
-        "number": 3,
+        "number": 2,
         "name": "Thu",
-        "detailedForecast": "SE winds 25 to 30 kt, becoming S 30 to 35 kt in the afternoon. Gusts up to 50 kt. Waves 3 to 4 ft. At the bay entrance, waves 6 to 9 ft, building to 8 to 11 ft in the afternoon. Patchy fog. Rain. Vsby 1 to 3 NM, decreasing to 1 NM or less in the afternoon."
+        "detailedForecast": "SE winds 25 to 30 kt with gusts up to 40 kt, becoming S 30 to 35 kt with gusts up to 50 kt in the afternoon. Waves 3 to 4 ft. At the bay entrance, waves 5 to 8 ft, building to 8 to 11 ft in the afternoon. Rain."
+      },
+      {
+        "number": 3,
+        "name": "Thu Night",
+        "detailedForecast": "S winds 30 to 40 kt with gusts up to 50 kt. Waves 2 to 4 ft, except 9 to 13 ft at the bay entrance. Rain."
       },
       {
         "number": 4,
-        "name": "Thu Night",
-        "detailedForecast": "S winds 30 to 40 kt with gusts up to 50 kt. Waves 2 to 4 ft, except 9 to 12 ft at the bay entrance. Rain. Patchy fog in the evening. Vsby 1 to 3 NM."
+        "name": "Fri",
+        "detailedForecast": "W winds 15 to 20 kt, increasing to 20 to 25 kt in the afternoon. Gusts up to 30 kt. Waves 2 to 4 ft. At the bay entrance, waves 8 to 11 ft, subsiding to 6 to 9 ft in the afternoon. Rain, mainly in the morning."
       }
     ]
   }
